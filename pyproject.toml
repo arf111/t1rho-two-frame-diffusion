@@ -1,0 +1,11 @@
+[tool.black]
+line-length = 120
+extend-exclude = "dd_modules"
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["scripts/t1p_diff/dd_modules"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "ANN"]
+ignore = ["ANN401"]

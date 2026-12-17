@@ -1,0 +1,7 @@
+matplotlib
+monai>=1.5
+numpy
+pandas
+scipy
+tabulate
+torch
